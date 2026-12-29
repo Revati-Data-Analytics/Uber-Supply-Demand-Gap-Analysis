@@ -91,3 +91,7 @@ The findings can help improve ride completion rates, customer satisfaction and o
 Data Analytics Project
 
 **Skills:** Excel | SQL | Python | Data Analysis | Data Visualization
+
+## Project Presentation
+
+**YouTube Video:** [Watch Uber Supply and Demand Gap Analysis](https://youtu.be/XzG46DXUbB0)
